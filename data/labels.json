@@ -22,7 +22,7 @@
   ]
  },
  "HumanSignal/label-studio": {
-  "fetched": "2026-11-23T08:02:11.069467+00:00",
+  "fetched": "2026-11-30T08:53:39.174024+00:00",
   "labels": [
    "good first issue"
   ]
@@ -65,8 +65,20 @@
   "fetched": "2026-11-27T08:58:22.319431+00:00",
   "labels": []
  },
+ "PaddlePaddle/Paddle": {
+  "fetched": "2026-11-30T08:53:39.174024+00:00",
+  "labels": [
+   "good first issue"
+  ]
+ },
  "Project-MONAI/MONAI": {
   "fetched": "2026-11-27T08:58:22.319431+00:00",
+  "labels": [
+   "good first issue"
+  ]
+ },
+ "Significant-Gravitas/AutoGPT": {
+  "fetched": "2026-11-30T08:53:39.174024+00:00",
   "labels": [
    "good first issue"
   ]
@@ -83,6 +95,12 @@
  },
  "TransformerLensOrg/TransformerLens": {
   "fetched": "2026-11-27T08:58:22.319431+00:00",
+  "labels": [
+   "good first issue"
+  ]
+ },
+ "Unstructured-IO/unstructured": {
+  "fetched": "2026-11-30T08:53:39.174024+00:00",
   "labels": [
    "good first issue"
   ]
@@ -160,6 +178,12 @@
    "easy"
   ]
  },
+ "camel-ai/camel": {
+  "fetched": "2026-11-30T08:53:39.174024+00:00",
+  "labels": [
+   "good first issue"
+  ]
+ },
  "dandi/dandi-cli": {
   "fetched": "2026-11-27T08:58:22.319431+00:00",
   "labels": [
@@ -168,8 +192,17 @@
   ]
  },
  "deepinv/deepinv": {
-  "fetched": "2026-11-23T08:02:11.069467+00:00",
+  "fetched": "2026-11-30T08:53:39.174024+00:00",
   "labels": [
+   "good first issue"
+  ]
+ },
+ "dipakkr/awesome-ai-engineering": {
+  "fetched": "2026-11-30T08:53:39.174024+00:00",
+  "labels": [
+   "beginner",
+   "easy pick",
+   "first-timers-only",
    "good first issue"
   ]
  },
@@ -183,6 +216,12 @@
   "fetched": "2026-11-27T08:58:22.319431+00:00",
   "labels": [
    "help wanted (easy)"
+  ]
+ },
+ "firecrawl/firecrawl": {
+  "fetched": "2026-11-30T08:53:39.174024+00:00",
+  "labels": [
+   "good first issue"
   ]
  },
  "flatironinstitute/CaImAn": {
@@ -204,7 +243,7 @@
   ]
  },
  "genn-team/genn": {
-  "fetched": "2026-11-23T08:02:11.069467+00:00",
+  "fetched": "2026-11-30T08:53:39.174024+00:00",
   "labels": [
    "good first issue"
   ]
@@ -271,7 +310,13 @@
   ]
  },
  "kylemath/EEGEdu": {
-  "fetched": "2026-11-23T08:02:11.069467+00:00",
+  "fetched": "2026-11-30T08:53:39.174024+00:00",
+  "labels": [
+   "good first issue"
+  ]
+ },
+ "langgenius/dify": {
+  "fetched": "2026-11-30T08:53:39.174024+00:00",
   "labels": [
    "good first issue"
   ]
@@ -284,7 +329,7 @@
   ]
  },
  "microsoft/qlib": {
-  "fetched": "2026-11-23T08:02:11.069467+00:00",
+  "fetched": "2026-11-30T08:53:39.174024+00:00",
   "labels": [
    "good first issue"
   ]
@@ -383,6 +428,18 @@
   "fetched": "2026-11-27T08:58:22.319431+00:00",
   "labels": []
  },
+ "ollama/ollama": {
+  "fetched": "2026-11-30T08:53:39.174024+00:00",
+  "labels": [
+   "good first issue"
+  ]
+ },
+ "onnx/onnx": {
+  "fetched": "2026-11-30T08:53:39.174024+00:00",
+  "labels": [
+   "good first issue"
+  ]
+ },
  "optuna/optuna": {
   "fetched": "2026-11-27T08:58:22.319431+00:00",
   "labels": [
@@ -400,7 +457,7 @@
   ]
  },
  "pyg-team/pytorch_geometric": {
-  "fetched": "2026-11-23T08:02:11.069467+00:00",
+  "fetched": "2026-11-30T08:53:39.174024+00:00",
   "labels": [
    "good first issue"
   ]
@@ -425,7 +482,7 @@
   ]
  },
  "ray-project/ray": {
-  "fetched": "2026-11-23T08:02:11.069467+00:00",
+  "fetched": "2026-11-30T08:53:39.174024+00:00",
   "labels": [
    "good-first-issue"
   ]
@@ -437,7 +494,7 @@
   ]
  },
  "scalableminds/webknossos": {
-  "fetched": "2026-11-23T08:02:11.069467+00:00",
+  "fetched": "2026-11-30T08:53:39.174024+00:00",
   "labels": [
    "good first issue"
   ]
@@ -457,13 +514,13 @@
   ]
  },
  "shap/shap": {
-  "fetched": "2026-11-23T08:02:11.069467+00:00",
+  "fetched": "2026-11-30T08:53:39.174024+00:00",
   "labels": [
    "good first issue"
   ]
  },
  "spinalcordtoolbox/spinalcordtoolbox": {
-  "fetched": "2026-11-23T08:02:11.069467+00:00",
+  "fetched": "2026-11-30T08:53:39.174024+00:00",
   "labels": [
    "good first issue"
   ]
@@ -476,6 +533,12 @@
  },
  "the-virtual-brain/tvb-root": {
   "fetched": "2026-11-27T08:58:22.319431+00:00",
+  "labels": [
+   "good first issue"
+  ]
+ },
+ "tracel-ai/burn": {
+  "fetched": "2026-11-30T08:53:39.174024+00:00",
   "labels": [
    "good first issue"
   ]
