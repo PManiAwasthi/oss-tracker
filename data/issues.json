@@ -1,7 +1,7 @@
 {
  "ME-ICA/tedana#1503": {
   "added": "2026-11-19",
-  "checked": "2026-12-01",
+  "checked": "2026-12-02",
   "comments": 1,
   "created": "2026-09-16T14:55:06Z",
   "labels": [
@@ -23,7 +23,7 @@
  },
  "ME-ICA/tedana#1556": {
   "added": "2026-12-01",
-  "checked": "2026-12-01",
+  "checked": "2026-12-02",
   "comments": 3,
   "created": "2026-12-01T15:04:49Z",
   "labels": [
@@ -44,9 +44,32 @@
   "title": "Output TSNR maps and summary statistics",
   "url": "https://github.com/ME-ICA/tedana/issues/1556"
  },
+ "TransformerLensOrg/TransformerLens#2071": {
+  "added": "2026-12-02",
+  "checked": "2026-12-02",
+  "comments": 1,
+  "created": "2026-11-30T13:39:53Z",
+  "labels": [
+   "bug",
+   "help wanted",
+   "good first issue",
+   "complexity-moderate",
+   "TransformerBridge"
+  ],
+  "lang": "Python",
+  "note": "",
+  "number": 2071,
+  "repo": "TransformerLensOrg/TransformerLens",
+  "score": 67,
+  "stars": 4122,
+  "status": "active",
+  "tier": 3,
+  "title": "[Bug Report] FactoredMatrix.S and AB disagree after an in-place factor update",
+  "url": "https://github.com/TransformerLensOrg/TransformerLens/issues/2071"
+ },
  "ViciousSquid/Dosidicus#31": {
   "added": "2026-11-19",
-  "checked": "2026-12-01",
+  "checked": "2026-12-02",
   "comments": 1,
   "created": "2026-03-10T15:28:54Z",
   "labels": [
@@ -67,7 +90,7 @@
  },
  "aramis-lab/clinica#1391": {
   "added": "2026-11-19",
-  "checked": "2026-12-01",
+  "checked": "2026-12-02",
   "comments": 6,
   "created": "2024-11-22T13:10:28Z",
   "labels": [
@@ -87,7 +110,7 @@
  },
  "bids-standard/bids-specification#2463": {
   "added": "2026-11-19",
-  "checked": "2026-12-01",
+  "checked": "2026-12-02",
   "comments": 10,
   "created": "2026-07-08T23:52:52Z",
   "labels": [
@@ -107,7 +130,7 @@
  },
  "brainglobe/cellfinder#626": {
   "added": "2026-11-19",
-  "checked": "2026-12-01",
+  "checked": "2026-12-02",
   "comments": 2,
   "created": "2026-06-11T12:47:52Z",
   "labels": [
@@ -127,7 +150,7 @@
  },
  "deepinv/deepinv#1265": {
   "added": "2026-11-23",
-  "checked": "2026-12-01",
+  "checked": "2026-12-02",
   "comments": 3,
   "created": "2026-07-10T12:46:07Z",
   "labels": [
@@ -148,7 +171,7 @@
  },
  "deepinv/deepinv#536": {
   "added": "2026-11-24",
-  "checked": "2026-12-01",
+  "checked": "2026-12-02",
   "comments": 3,
   "created": "2025-06-13T17:30:39Z",
   "labels": [
@@ -169,7 +192,7 @@
  },
  "flatironinstitute/nemos#642": {
   "added": "2026-11-19",
-  "checked": "2026-12-01",
+  "checked": "2026-12-02",
   "comments": 6,
   "created": "2026-10-14T00:49:52Z",
   "labels": [
@@ -189,7 +212,7 @@
  },
  "genn-team/genn#752": {
   "added": "2026-11-23",
-  "checked": "2026-12-01",
+  "checked": "2026-12-02",
   "comments": 2,
   "created": "2026-05-18T12:31:46Z",
   "labels": [
@@ -209,7 +232,7 @@
  },
  "ggml-org/llama.cpp#10747": {
   "added": "2026-11-19",
-  "checked": "2026-12-01",
+  "checked": "2026-12-02",
   "comments": 41,
   "created": "2024-12-10T05:12:25Z",
   "labels": [
@@ -230,7 +253,7 @@
  },
  "huggingface/peft#2310": {
   "added": "2026-11-19",
-  "checked": "2026-12-01",
+  "checked": "2026-12-02",
   "comments": 180,
   "created": "2025-01-07T07:07:50Z",
   "labels": [
@@ -251,7 +274,7 @@
  },
  "langgenius/dify#45166": {
   "added": "2026-11-30",
-  "checked": "2026-12-01",
+  "checked": "2026-12-02",
   "comments": 8,
   "created": "2026-10-30T14:15:54Z",
   "labels": [
@@ -268,28 +291,9 @@
   "title": "rewrite property to accept session: Session as parameter",
   "url": "https://github.com/langgenius/dify/issues/45166"
  },
- "langgenius/dify#45585": {
-  "added": "2026-11-30",
-  "checked": "2026-12-01",
-  "comments": 9,
-  "created": "2026-11-04T18:06:03Z",
-  "labels": [
-   "good first issue"
-  ],
-  "lang": "Python",
-  "note": "recent claim comment",
-  "number": 45585,
-  "repo": "langgenius/dify",
-  "score": 23,
-  "stars": 162142,
-  "status": "maybe-claimed",
-  "tier": 2,
-  "title": "too much Mock(spec=",
-  "url": "https://github.com/langgenius/dify/issues/45585"
- },
  "mne-tools/mne-python#14385": {
   "added": "2026-11-19",
-  "checked": "2026-12-01",
+  "checked": "2026-12-02",
   "comments": 2,
   "created": "2026-10-07T17:12:00Z",
   "labels": [
@@ -309,7 +313,7 @@
  },
  "nest/nest-simulator#3398": {
   "added": "2026-11-19",
-  "checked": "2026-12-01",
+  "checked": "2026-12-02",
   "comments": 2,
   "created": "2025-01-25T13:17:15Z",
   "labels": [
@@ -332,7 +336,7 @@
  },
  "nest/nest-simulator#3399": {
   "added": "2026-11-19",
-  "checked": "2026-12-01",
+  "checked": "2026-12-02",
   "comments": 2,
   "created": "2025-02-06T14:28:06Z",
   "labels": [
@@ -354,7 +358,7 @@
  },
  "nest/nest-simulator#3734": {
   "added": "2026-11-19",
-  "checked": "2026-12-01",
+  "checked": "2026-12-02",
   "comments": 1,
   "created": "2026-02-08T12:13:31Z",
   "labels": [
@@ -376,7 +380,7 @@
  },
  "neuronsimulator/nrn#3881": {
   "added": "2026-11-19",
-  "checked": "2026-12-01",
+  "checked": "2026-12-02",
   "comments": 0,
   "created": "2026-10-05T12:33:55Z",
   "labels": [
@@ -397,7 +401,7 @@
  },
  "neuropoly/spinalcordtoolbox#4748": {
   "added": "2026-11-19",
-  "checked": "2026-12-01",
+  "checked": "2026-12-02",
   "comments": 1,
   "created": "2024-12-06T16:42:45Z",
   "labels": [
@@ -418,7 +422,7 @@
  },
  "onnx/onnx#7212": {
   "added": "2026-11-30",
-  "checked": "2026-12-01",
+  "checked": "2026-12-02",
   "comments": 4,
   "created": "2025-08-08T14:46:44Z",
   "labels": [
@@ -440,7 +444,7 @@
  },
  "pytorch/pytorch#153410": {
   "added": "2026-11-19",
-  "checked": "2026-12-01",
+  "checked": "2026-12-02",
   "comments": 19,
   "created": "2025-05-12T20:49:55Z",
   "labels": [
@@ -462,7 +466,7 @@
  },
  "pytorch/pytorch#158968": {
   "added": "2026-11-19",
-  "checked": "2026-12-01",
+  "checked": "2026-12-02",
   "comments": 19,
   "created": "2025-07-23T20:50:55Z",
   "labels": [
@@ -487,7 +491,7 @@
  },
  "ray-project/ray#52656": {
   "added": "2026-11-23",
-  "checked": "2026-12-01",
+  "checked": "2026-12-02",
   "comments": 3,
   "created": "2025-04-28T17:51:56Z",
   "labels": [
@@ -510,7 +514,7 @@
  },
  "ray-project/ray#53591": {
   "added": "2026-11-23",
-  "checked": "2026-12-01",
+  "checked": "2026-12-02",
   "comments": 5,
   "created": "2025-06-05T18:35:44Z",
   "labels": [
@@ -533,7 +537,7 @@
  },
  "ray-project/ray#59884": {
   "added": "2026-11-23",
-  "checked": "2026-12-01",
+  "checked": "2026-12-02",
   "comments": 9,
   "created": "2026-01-06T08:07:52Z",
   "labels": [
@@ -554,7 +558,7 @@
  },
  "ray-project/ray#62480": {
   "added": "2026-11-23",
-  "checked": "2026-12-01",
+  "checked": "2026-12-02",
   "comments": 7,
   "created": "2026-04-09T21:40:01Z",
   "labels": [
@@ -579,7 +583,7 @@
  },
  "ray-project/ray#64880": {
   "added": "2026-11-23",
-  "checked": "2026-12-01",
+  "checked": "2026-12-02",
   "comments": 6,
   "created": "2026-07-20T17:07:21Z",
   "labels": [
@@ -600,7 +604,7 @@
  },
  "run-llama/llama_index#24363": {
   "added": "2026-11-23",
-  "checked": "2026-12-01",
+  "checked": "2026-12-02",
   "comments": 1,
   "created": "2026-11-21T04:02:56Z",
   "labels": [
@@ -619,7 +623,7 @@
  },
  "spinalcordtoolbox/spinalcordtoolbox#4748": {
   "added": "2026-11-23",
-  "checked": "2026-12-01",
+  "checked": "2026-12-02",
   "comments": 1,
   "created": "2024-12-06T16:42:45Z",
   "labels": [

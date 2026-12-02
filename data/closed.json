@@ -91,6 +91,27 @@
   "title": "Weights information missing for DRUNet",
   "url": "https://github.com/deepinv/deepinv/issues/899"
  },
+ "langgenius/dify#45585": {
+  "added": "2026-11-30",
+  "checked": "2026-12-01",
+  "closed_on": "2026-12-02",
+  "closed_reason": "open PR by jdabid",
+  "comments": 9,
+  "created": "2026-11-04T18:06:03Z",
+  "labels": [
+   "good first issue"
+  ],
+  "lang": "Python",
+  "note": "recent claim comment",
+  "number": 45585,
+  "repo": "langgenius/dify",
+  "score": 23,
+  "stars": 162142,
+  "status": "closed",
+  "tier": 2,
+  "title": "too much Mock(spec=",
+  "url": "https://github.com/langgenius/dify/issues/45585"
+ },
  "neuropoly/spinalcordtoolbox#5141": {
   "added": "2026-11-19",
   "checked": "2026-11-27",
