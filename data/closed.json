@@ -1,4 +1,29 @@
 {
+ "TransformerLensOrg/TransformerLens#2071": {
+  "added": "2026-12-02",
+  "checked": "2026-12-05",
+  "closed_on": "2026-12-06",
+  "closed_reason": "issue closed",
+  "comments": 1,
+  "created": "2026-11-30T13:39:53Z",
+  "labels": [
+   "bug",
+   "help wanted",
+   "good first issue",
+   "complexity-moderate",
+   "TransformerBridge"
+  ],
+  "lang": "Python",
+  "note": "",
+  "number": 2071,
+  "repo": "TransformerLensOrg/TransformerLens",
+  "score": 67,
+  "stars": 4122,
+  "status": "closed",
+  "tier": 3,
+  "title": "[Bug Report] FactoredMatrix.S and AB disagree after an in-place factor update",
+  "url": "https://github.com/TransformerLensOrg/TransformerLens/issues/2071"
+ },
  "deepinv/deepinv#1112": {
   "added": "2026-11-23",
   "checked": "2026-11-23",
