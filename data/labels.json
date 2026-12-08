@@ -28,7 +28,7 @@
   ]
  },
  "HumanSignal/label-studio": {
-  "fetched": "2026-11-30T08:53:39.174024+00:00",
+  "fetched": "2026-12-08T11:10:09.169995+00:00",
   "labels": [
    "good first issue"
   ]
@@ -84,7 +84,7 @@
   ]
  },
  "PaddlePaddle/Paddle": {
-  "fetched": "2026-11-30T08:53:39.174024+00:00",
+  "fetched": "2026-12-08T11:10:09.169995+00:00",
   "labels": [
    "good first issue"
   ]
@@ -96,7 +96,7 @@
   ]
  },
  "Significant-Gravitas/AutoGPT": {
-  "fetched": "2026-11-30T08:53:39.174024+00:00",
+  "fetched": "2026-12-08T11:10:09.169995+00:00",
   "labels": [
    "good first issue"
   ]
@@ -118,7 +118,7 @@
   ]
  },
  "Unstructured-IO/unstructured": {
-  "fetched": "2026-11-30T08:53:39.174024+00:00",
+  "fetched": "2026-12-08T11:10:09.169995+00:00",
   "labels": [
    "good first issue"
   ]
@@ -203,7 +203,7 @@
   ]
  },
  "camel-ai/camel": {
-  "fetched": "2026-11-30T08:53:39.174024+00:00",
+  "fetched": "2026-12-08T11:10:09.169995+00:00",
   "labels": [
    "good first issue"
   ]
@@ -216,13 +216,13 @@
   ]
  },
  "deepinv/deepinv": {
-  "fetched": "2026-11-30T08:53:39.174024+00:00",
+  "fetched": "2026-12-08T11:10:09.169995+00:00",
   "labels": [
    "good first issue"
   ]
  },
  "dipakkr/awesome-ai-engineering": {
-  "fetched": "2026-11-30T08:53:39.174024+00:00",
+  "fetched": "2026-12-08T11:10:09.169995+00:00",
   "labels": [
    "beginner",
    "easy pick",
@@ -243,7 +243,7 @@
   ]
  },
  "firecrawl/firecrawl": {
-  "fetched": "2026-11-30T08:53:39.174024+00:00",
+  "fetched": "2026-12-08T11:10:09.169995+00:00",
   "labels": [
    "good first issue"
   ]
@@ -267,7 +267,7 @@
   ]
  },
  "genn-team/genn": {
-  "fetched": "2026-11-30T08:53:39.174024+00:00",
+  "fetched": "2026-12-08T11:10:09.169995+00:00",
   "labels": [
    "good first issue"
   ]
@@ -340,13 +340,13 @@
   ]
  },
  "kylemath/EEGEdu": {
-  "fetched": "2026-11-30T08:53:39.174024+00:00",
+  "fetched": "2026-12-08T11:10:09.169995+00:00",
   "labels": [
    "good first issue"
   ]
  },
  "langgenius/dify": {
-  "fetched": "2026-11-30T08:53:39.174024+00:00",
+  "fetched": "2026-12-08T11:10:09.169995+00:00",
   "labels": [
    "good first issue"
   ]
@@ -359,7 +359,7 @@
   ]
  },
  "microsoft/qlib": {
-  "fetched": "2026-11-30T08:53:39.174024+00:00",
+  "fetched": "2026-12-08T11:10:09.169995+00:00",
   "labels": [
    "good first issue"
   ]
@@ -467,13 +467,13 @@
   "labels": []
  },
  "ollama/ollama": {
-  "fetched": "2026-11-30T08:53:39.174024+00:00",
+  "fetched": "2026-12-08T11:10:09.169995+00:00",
   "labels": [
    "good first issue"
   ]
  },
  "onnx/onnx": {
-  "fetched": "2026-11-30T08:53:39.174024+00:00",
+  "fetched": "2026-12-08T11:10:09.169995+00:00",
   "labels": [
    "good first issue"
   ]
@@ -495,7 +495,7 @@
   ]
  },
  "pyg-team/pytorch_geometric": {
-  "fetched": "2026-11-30T08:53:39.174024+00:00",
+  "fetched": "2026-12-08T11:10:09.169995+00:00",
   "labels": [
    "good first issue"
   ]
@@ -520,7 +520,7 @@
   ]
  },
  "ray-project/ray": {
-  "fetched": "2026-11-30T08:53:39.174024+00:00",
+  "fetched": "2026-12-08T11:10:09.169995+00:00",
   "labels": [
    "good-first-issue"
   ]
@@ -539,7 +539,7 @@
   ]
  },
  "scalableminds/webknossos": {
-  "fetched": "2026-11-30T08:53:39.174024+00:00",
+  "fetched": "2026-12-08T11:10:09.169995+00:00",
   "labels": [
    "good first issue"
   ]
@@ -559,7 +559,7 @@
   ]
  },
  "shap/shap": {
-  "fetched": "2026-11-30T08:53:39.174024+00:00",
+  "fetched": "2026-12-08T11:10:09.169995+00:00",
   "labels": [
    "good first issue"
   ]
@@ -571,7 +571,7 @@
   ]
  },
  "spinalcordtoolbox/spinalcordtoolbox": {
-  "fetched": "2026-11-30T08:53:39.174024+00:00",
+  "fetched": "2026-12-08T11:10:09.169995+00:00",
   "labels": [
    "good first issue"
   ]
@@ -589,7 +589,7 @@
   ]
  },
  "tracel-ai/burn": {
-  "fetched": "2026-11-30T08:53:39.174024+00:00",
+  "fetched": "2026-12-08T11:10:09.169995+00:00",
   "labels": [
    "good first issue"
   ]

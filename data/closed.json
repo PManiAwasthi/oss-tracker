@@ -137,6 +137,31 @@
   "title": "too much Mock(spec=",
   "url": "https://github.com/langgenius/dify/issues/45585"
  },
+ "nest/nest-simulator#3398": {
+  "added": "2026-11-19",
+  "checked": "2026-12-07",
+  "closed_on": "2026-12-08",
+  "closed_reason": "open PR by zuolincheng",
+  "comments": 2,
+  "created": "2025-01-25T13:17:15Z",
+  "labels": [
+   "T: Bug",
+   "S: Normal",
+   "I: Behavior changes",
+   "good first issue",
+   "stale"
+  ],
+  "lang": "C++",
+  "note": "",
+  "number": 3398,
+  "repo": "nest/nest-simulator",
+  "score": 45,
+  "stars": 678,
+  "status": "closed",
+  "tier": 3,
+  "title": "Revise semantics and documentation of Disconnect",
+  "url": "https://github.com/nest/nest-simulator/issues/3398"
+ },
  "neuropoly/spinalcordtoolbox#5141": {
   "added": "2026-11-19",
   "checked": "2026-11-27",
@@ -158,6 +183,27 @@
   "tier": 3,
   "title": "Display filename for image being shown in QC report (i.e. output image, rather than input image)",
   "url": "https://github.com/spinalcordtoolbox/spinalcordtoolbox/issues/5141"
+ },
+ "run-llama/llama_index#24694": {
+  "added": "2026-12-07",
+  "checked": "2026-12-07",
+  "closed_on": "2026-12-08",
+  "closed_reason": "not found",
+  "comments": 0,
+  "created": "2026-12-04T03:50:10Z",
+  "labels": [
+   "good first issue"
+  ],
+  "lang": "Python",
+  "note": "",
+  "number": 24694,
+  "repo": "run-llama/llama_index",
+  "score": 58,
+  "stars": 53176,
+  "status": "closed",
+  "tier": 2,
+  "title": "[Feature Request]: Official Kling AI (Global) tool integration (`llama-index-tools-kling`) & MCP example",
+  "url": "https://github.com/run-llama/llama_index/issues/24694"
  },
  "spinalcordtoolbox/spinalcordtoolbox#5141": {
   "added": "2026-11-23",
