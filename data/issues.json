@@ -1,7 +1,7 @@
 {
  "ME-ICA/tedana#1503": {
   "added": "2026-11-19",
-  "checked": "2026-12-08",
+  "checked": "2026-12-09",
   "comments": 1,
   "created": "2026-09-16T14:55:06Z",
   "labels": [
@@ -23,7 +23,7 @@
  },
  "ME-ICA/tedana#1556": {
   "added": "2026-12-01",
-  "checked": "2026-12-08",
+  "checked": "2026-12-09",
   "comments": 3,
   "created": "2026-12-01T15:04:49Z",
   "labels": [
@@ -46,7 +46,7 @@
  },
  "ViciousSquid/Dosidicus#31": {
   "added": "2026-11-19",
-  "checked": "2026-12-08",
+  "checked": "2026-12-09",
   "comments": 1,
   "created": "2026-03-10T15:28:54Z",
   "labels": [
@@ -67,7 +67,7 @@
  },
  "aramis-lab/clinica#1391": {
   "added": "2026-11-19",
-  "checked": "2026-12-08",
+  "checked": "2026-12-09",
   "comments": 6,
   "created": "2024-11-22T13:10:28Z",
   "labels": [
@@ -85,9 +85,28 @@
   "title": "Fix the indentation in OASIS3-to-BIDS - supported modalities",
   "url": "https://github.com/aramis-lab/clinica/issues/1391"
  },
+ "bids-standard/bids-specification#2186": {
+  "added": "2026-12-09",
+  "checked": "2026-12-09",
+  "comments": 2,
+  "created": "2025-08-26T14:16:00Z",
+  "labels": [
+   "good first issue"
+  ],
+  "lang": "Python",
+  "note": "",
+  "number": 2186,
+  "repo": "bids-standard/bids-specification",
+  "score": 45,
+  "stars": 383,
+  "status": "active",
+  "tier": 3,
+  "title": "Idea: Use MathJax for expressions",
+  "url": "https://github.com/bids-standard/bids-specification/issues/2186"
+ },
  "bids-standard/bids-specification#2463": {
   "added": "2026-11-19",
-  "checked": "2026-12-08",
+  "checked": "2026-12-09",
   "comments": 10,
   "created": "2026-07-08T23:52:52Z",
   "labels": [
@@ -107,7 +126,7 @@
  },
  "brainglobe/cellfinder#626": {
   "added": "2026-11-19",
-  "checked": "2026-12-08",
+  "checked": "2026-12-09",
   "comments": 2,
   "created": "2026-06-11T12:47:52Z",
   "labels": [
@@ -127,7 +146,7 @@
  },
  "deepinv/deepinv#1265": {
   "added": "2026-11-23",
-  "checked": "2026-12-08",
+  "checked": "2026-12-09",
   "comments": 3,
   "created": "2026-07-10T12:46:07Z",
   "labels": [
@@ -148,7 +167,7 @@
  },
  "deepinv/deepinv#536": {
   "added": "2026-11-24",
-  "checked": "2026-12-08",
+  "checked": "2026-12-09",
   "comments": 3,
   "created": "2025-06-13T17:30:39Z",
   "labels": [
@@ -169,7 +188,7 @@
  },
  "flatironinstitute/nemos#642": {
   "added": "2026-11-19",
-  "checked": "2026-12-08",
+  "checked": "2026-12-09",
   "comments": 6,
   "created": "2026-10-14T00:49:52Z",
   "labels": [
@@ -189,7 +208,7 @@
  },
  "genn-team/genn#752": {
   "added": "2026-11-23",
-  "checked": "2026-12-08",
+  "checked": "2026-12-09",
   "comments": 2,
   "created": "2026-05-18T12:31:46Z",
   "labels": [
@@ -209,7 +228,7 @@
  },
  "ggml-org/llama.cpp#10747": {
   "added": "2026-11-19",
-  "checked": "2026-12-08",
+  "checked": "2026-12-09",
   "comments": 41,
   "created": "2024-12-10T05:12:25Z",
   "labels": [
@@ -230,7 +249,7 @@
  },
  "huggingface/peft#2310": {
   "added": "2026-11-19",
-  "checked": "2026-12-08",
+  "checked": "2026-12-09",
   "comments": 180,
   "created": "2025-01-07T07:07:50Z",
   "labels": [
@@ -251,7 +270,7 @@
  },
  "langgenius/dify#45166": {
   "added": "2026-11-30",
-  "checked": "2026-12-08",
+  "checked": "2026-12-09",
   "comments": 8,
   "created": "2026-10-30T14:15:54Z",
   "labels": [
@@ -268,28 +287,9 @@
   "title": "rewrite property to accept session: Session as parameter",
   "url": "https://github.com/langgenius/dify/issues/45166"
  },
- "langgenius/dify#48050": {
-  "added": "2026-12-08",
-  "checked": "2026-12-08",
-  "comments": 1,
-  "created": "2026-12-08T08:46:44Z",
-  "labels": [
-   "good first issue"
-  ],
-  "lang": "Python",
-  "note": "",
-  "number": 48050,
-  "repo": "langgenius/dify",
-  "score": 58,
-  "stars": 162632,
-  "status": "active",
-  "tier": 2,
-  "title": "npx jscpd . detect dup",
-  "url": "https://github.com/langgenius/dify/issues/48050"
- },
  "mne-tools/mne-python#14385": {
   "added": "2026-11-19",
-  "checked": "2026-12-08",
+  "checked": "2026-12-09",
   "comments": 2,
   "created": "2026-10-07T17:12:00Z",
   "labels": [
@@ -309,7 +309,7 @@
  },
  "nest/nest-simulator#3399": {
   "added": "2026-11-19",
-  "checked": "2026-12-08",
+  "checked": "2026-12-09",
   "comments": 2,
   "created": "2025-02-06T14:28:06Z",
   "labels": [
@@ -331,7 +331,7 @@
  },
  "nest/nest-simulator#3734": {
   "added": "2026-11-19",
-  "checked": "2026-12-08",
+  "checked": "2026-12-09",
   "comments": 1,
   "created": "2026-02-08T12:13:31Z",
   "labels": [
@@ -341,19 +341,19 @@
    "good first issue"
   ],
   "lang": "C++",
-  "note": "recent claim comment",
+  "note": "",
   "number": 3734,
   "repo": "nest/nest-simulator",
-  "score": 35,
+  "score": 55,
   "stars": 678,
-  "status": "maybe-claimed",
+  "status": "active",
   "tier": 3,
   "title": "Revise node argument to update_value_param()",
   "url": "https://github.com/nest/nest-simulator/issues/3734"
  },
  "neuronsimulator/nrn#3881": {
   "added": "2026-11-19",
-  "checked": "2026-12-08",
+  "checked": "2026-12-09",
   "comments": 0,
   "created": "2026-10-05T12:33:55Z",
   "labels": [
@@ -374,7 +374,7 @@
  },
  "neuropoly/spinalcordtoolbox#4748": {
   "added": "2026-11-19",
-  "checked": "2026-12-08",
+  "checked": "2026-12-09",
   "comments": 1,
   "created": "2024-12-06T16:42:45Z",
   "labels": [
@@ -395,7 +395,7 @@
  },
  "onnx/onnx#7212": {
   "added": "2026-11-30",
-  "checked": "2026-12-08",
+  "checked": "2026-12-09",
   "comments": 4,
   "created": "2025-08-08T14:46:44Z",
   "labels": [
@@ -417,7 +417,7 @@
  },
  "pytorch/pytorch#153410": {
   "added": "2026-11-19",
-  "checked": "2026-12-08",
+  "checked": "2026-12-09",
   "comments": 19,
   "created": "2025-05-12T20:49:55Z",
   "labels": [
@@ -439,7 +439,7 @@
  },
  "pytorch/pytorch#158968": {
   "added": "2026-11-19",
-  "checked": "2026-12-08",
+  "checked": "2026-12-09",
   "comments": 19,
   "created": "2025-07-23T20:50:55Z",
   "labels": [
@@ -464,7 +464,7 @@
  },
  "ray-project/ray#52656": {
   "added": "2026-11-23",
-  "checked": "2026-12-08",
+  "checked": "2026-12-09",
   "comments": 3,
   "created": "2025-04-28T17:51:56Z",
   "labels": [
@@ -487,7 +487,7 @@
  },
  "ray-project/ray#53591": {
   "added": "2026-11-23",
-  "checked": "2026-12-08",
+  "checked": "2026-12-09",
   "comments": 5,
   "created": "2025-06-05T18:35:44Z",
   "labels": [
@@ -510,7 +510,7 @@
  },
  "ray-project/ray#59884": {
   "added": "2026-11-23",
-  "checked": "2026-12-08",
+  "checked": "2026-12-09",
   "comments": 9,
   "created": "2026-01-06T08:07:52Z",
   "labels": [
@@ -531,7 +531,7 @@
  },
  "ray-project/ray#62480": {
   "added": "2026-11-23",
-  "checked": "2026-12-08",
+  "checked": "2026-12-09",
   "comments": 7,
   "created": "2026-04-09T21:40:01Z",
   "labels": [
@@ -556,7 +556,7 @@
  },
  "ray-project/ray#64880": {
   "added": "2026-11-23",
-  "checked": "2026-12-08",
+  "checked": "2026-12-09",
   "comments": 6,
   "created": "2026-07-20T17:07:21Z",
   "labels": [
@@ -577,7 +577,7 @@
  },
  "rtk-ai/rtk#4746": {
   "added": "2026-12-07",
-  "checked": "2026-12-08",
+  "checked": "2026-12-09",
   "comments": 2,
   "created": "2026-10-23T07:24:18Z",
   "labels": [
@@ -588,19 +588,19 @@
    "platform:windows"
   ],
   "lang": "Rust",
-  "note": "recent claim comment",
+  "note": "",
   "number": 4746,
   "repo": "rtk-ai/rtk",
-  "score": 33,
+  "score": 53,
   "stars": 88994,
-  "status": "maybe-claimed",
+  "status": "active",
   "tier": 2,
   "title": "Windows: .hook_warn_last mtime never advances, so the daily hook reminder prints on every command",
   "url": "https://github.com/rtk-ai/rtk/issues/4746"
  },
  "run-llama/llama_index#24363": {
   "added": "2026-11-23",
-  "checked": "2026-12-08",
+  "checked": "2026-12-09",
   "comments": 1,
   "created": "2026-11-21T04:02:56Z",
   "labels": [
@@ -619,7 +619,7 @@
  },
  "run-llama/llama_index#24686": {
   "added": "2026-12-07",
-  "checked": "2026-12-08",
+  "checked": "2026-12-09",
   "comments": 2,
   "created": "2026-12-03T11:22:51Z",
   "labels": [
@@ -640,7 +640,7 @@
  },
  "shareAI-lab/learn-claude-code#355": {
   "added": "2026-12-07",
-  "checked": "2026-12-08",
+  "checked": "2026-12-09",
   "comments": 1,
   "created": "2026-06-08T22:58:23Z",
   "labels": [
@@ -659,7 +659,7 @@
  },
  "spinalcordtoolbox/spinalcordtoolbox#4748": {
   "added": "2026-11-23",
-  "checked": "2026-12-08",
+  "checked": "2026-12-09",
   "comments": 1,
   "created": "2024-12-06T16:42:45Z",
   "labels": [

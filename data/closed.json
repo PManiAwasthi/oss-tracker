@@ -137,6 +137,27 @@
   "title": "too much Mock(spec=",
   "url": "https://github.com/langgenius/dify/issues/45585"
  },
+ "langgenius/dify#48050": {
+  "added": "2026-12-08",
+  "checked": "2026-12-08",
+  "closed_on": "2026-12-09",
+  "closed_reason": "open PR by mayank-kamdi",
+  "comments": 1,
+  "created": "2026-12-08T08:46:44Z",
+  "labels": [
+   "good first issue"
+  ],
+  "lang": "Python",
+  "note": "",
+  "number": 48050,
+  "repo": "langgenius/dify",
+  "score": 58,
+  "stars": 162632,
+  "status": "closed",
+  "tier": 2,
+  "title": "npx jscpd . detect dup",
+  "url": "https://github.com/langgenius/dify/issues/48050"
+ },
  "nest/nest-simulator#3398": {
   "added": "2026-11-19",
   "checked": "2026-12-07",
