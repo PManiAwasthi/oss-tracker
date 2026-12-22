@@ -24,6 +24,30 @@
   "title": "[Bug Report] FactoredMatrix.S and AB disagree after an in-place factor update",
   "url": "https://github.com/TransformerLensOrg/TransformerLens/issues/2071"
  },
+ "apache/airflow#79263": {
+  "added": "2026-12-18",
+  "checked": "2026-12-21",
+  "closed_on": "2026-12-22",
+  "closed_reason": "open PR by orlandoascanio",
+  "comments": 2,
+  "created": "2026-12-17T11:28:43Z",
+  "labels": [
+   "area:providers",
+   "kind:feature",
+   "good first issue",
+   "provider:databricks"
+  ],
+  "lang": "Python",
+  "note": "recent claim comment",
+  "number": 79263,
+  "repo": "apache/airflow",
+  "score": 38,
+  "stars": 47975,
+  "status": "closed",
+  "tier": 2,
+  "title": "Document using Unity Ontology tools from Airflow agents with DatabricksUnityMCPToolset",
+  "url": "https://github.com/apache/airflow/issues/79263"
+ },
  "deepinv/deepinv#1112": {
   "added": "2026-11-23",
   "checked": "2026-11-23",
@@ -248,6 +272,27 @@
   "tier": 2,
   "title": "[Feature Request]: Official Kling AI (Global) tool integration (`llama-index-tools-kling`) & MCP example",
   "url": "https://github.com/run-llama/llama_index/issues/24694"
+ },
+ "run-llama/llama_index#25002": {
+  "added": "2026-12-21",
+  "checked": "2026-12-21",
+  "closed_on": "2026-12-22",
+  "closed_reason": "open PR by rishit260718",
+  "comments": 0,
+  "created": "2026-12-18T22:25:49Z",
+  "labels": [
+   "good first issue"
+  ],
+  "lang": "Python",
+  "note": "",
+  "number": 25002,
+  "repo": "run-llama/llama_index",
+  "score": 58,
+  "stars": 53316,
+  "status": "closed",
+  "tier": 2,
+  "title": "Docs proposal: 'Waiting on the outside world' checklist section for the deployment docs (LlamaAgents / llamactl)",
+  "url": "https://github.com/run-llama/llama_index/issues/25002"
  },
  "spinalcordtoolbox/spinalcordtoolbox#5141": {
   "added": "2026-11-23",
