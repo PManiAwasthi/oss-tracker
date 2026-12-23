@@ -229,6 +229,31 @@
   "title": "Display filename for image being shown in QC report (i.e. output image, rather than input image)",
   "url": "https://github.com/spinalcordtoolbox/spinalcordtoolbox/issues/5141"
  },
+ "ray-project/ray#53591": {
+  "added": "2026-11-23",
+  "checked": "2026-12-22",
+  "closed_on": "2026-12-23",
+  "closed_reason": "open PR by ishitadas03",
+  "comments": 5,
+  "created": "2025-06-05T18:35:44Z",
+  "labels": [
+   "good-first-issue",
+   "enhancement",
+   "P1",
+   "usability",
+   "core"
+  ],
+  "lang": "Python",
+  "note": "",
+  "number": 53591,
+  "repo": "ray-project/ray",
+  "score": 33,
+  "stars": 44365,
+  "status": "closed",
+  "tier": 2,
+  "title": "[Core] ray._raylet.ObjectRef and ray.types.ObjectRef type compabtibility",
+  "url": "https://github.com/ray-project/ray/issues/53591"
+ },
  "run-llama/llama_index#24686": {
   "added": "2026-12-07",
   "checked": "2026-12-13",
