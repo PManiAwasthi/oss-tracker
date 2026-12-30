@@ -24,6 +24,29 @@
   "title": "[Bug Report] FactoredMatrix.S and AB disagree after an in-place factor update",
   "url": "https://github.com/TransformerLensOrg/TransformerLens/issues/2071"
  },
+ "ViciousSquid/Dosidicus#31": {
+  "added": "2026-11-19",
+  "checked": "2026-12-29",
+  "closed_on": "2026-12-30",
+  "closed_reason": "open PR by joshua-anojulu",
+  "comments": 1,
+  "created": "2026-03-10T15:28:54Z",
+  "labels": [
+   "help wanted",
+   "good first issue",
+   "ToDo"
+  ],
+  "lang": "Python",
+  "note": "",
+  "number": 31,
+  "repo": "ViciousSquid/Dosidicus",
+  "score": 55,
+  "stars": 335,
+  "status": "closed",
+  "tier": 3,
+  "title": "ToDo: Squid should change size based on age",
+  "url": "https://github.com/ViciousSquid/Dosidicus/issues/31"
+ },
  "apache/airflow#79263": {
   "added": "2026-12-18",
   "checked": "2026-12-21",
