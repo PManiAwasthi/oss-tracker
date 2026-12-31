@@ -230,6 +230,29 @@
   "title": "Revise semantics and documentation of Disconnect",
   "url": "https://github.com/nest/nest-simulator/issues/3398"
  },
+ "neuronsimulator/nrn#3881": {
+  "added": "2026-11-19",
+  "checked": "2026-12-30",
+  "closed_on": "2026-12-31",
+  "closed_reason": "issue closed",
+  "comments": 0,
+  "created": "2026-10-05T12:33:55Z",
+  "labels": [
+   "enhancement",
+   "good for beginners",
+   "nmodl"
+  ],
+  "lang": "C++",
+  "note": "recent claim comment",
+  "number": 3881,
+  "repo": "neuronsimulator/nrn",
+  "score": 25,
+  "stars": 569,
+  "status": "closed",
+  "tier": 3,
+  "title": "Replace Crout LU decomposition with Eigen",
+  "url": "https://github.com/neuronsimulator/nrn/issues/3881"
+ },
  "neuropoly/spinalcordtoolbox#5141": {
   "added": "2026-11-19",
   "checked": "2026-11-27",

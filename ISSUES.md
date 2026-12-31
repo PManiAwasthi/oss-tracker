@@ -1,68 +1,68 @@
 # Open-source opportunities: AI × Neuroscience
-_Updated 2026-12-30 07:02 UTC · 30 active · +0 new today · 1 closed today_
+_Updated 2026-12-31 07:07 UTC · 29 active · +0 new today · 1 closed today_
 
 ## Top 15 candidates
 <!-- TOP-START -->
 | Score | Issue | Repo | Lang | Labels | Age | 💬 |
 |---|---|---|---|---|---|---|
-| 154 | [Remove `ignored` classifications from code.](https://github.com/ME-ICA/tedana/issues/1503) ⭐ yours | ME-ICA/tedana | Python | good first issue, refactoring, effort: low | 104d | 1 |
-| 59 | [Add support for saving larger-resolution images](https://github.com/mne-tools/mne-python/issues/14385) | mne-tools/mne-python | Python | ENH, EASY | 83d | 2 |
-| 55 | [Revise node argument to update_value_param()](https://github.com/nest/nest-simulator/issues/3734) | nest/nest-simulator | C++ | S: Normal, T: Maintenance, I: No breaking change | 324d | 1 |
-| 54 | [[Feature] progress bar during saving of curated data in the `napari` GUI](https://github.com/brainglobe/cellfinder/issues/626) | brainglobe/cellfinder | Python | enhancement, good first issue | 201d | 2 |
-| 54 | [1D intercept of length 1 is accepted as `fix_params` in population GLM with more than 1 un](https://github.com/flatironinstitute/nemos/issues/642) | flatironinstitute/nemos | Python | bug, good first issue | 77d | 6 |
-| 54 | [Include problematic code in ErrorHandler reports](https://github.com/genn-team/genn/issues/752) | genn-team/genn | C++ | enhancement, good first issue | 225d | 2 |
-| 53 | [Windows: .hook_warn_last mtime never advances, so the daily hook reminder prints on every ](https://github.com/rtk-ai/rtk/issues/4746) | rtk-ai/rtk | Rust | bug, good first issue, area:cli | 67d | 2 |
-| 50 | [Test CI test on Apple MPS](https://github.com/deepinv/deepinv/issues/1265) | deepinv/deepinv | Python | good first issue, priority: low, core | 172d | 3 |
-| 45 | [Idea: Use MathJax for expressions](https://github.com/bids-standard/bids-specification/issues/2186) | bids-standard/bids-specification | Python | good first issue | 490d | 2 |
-| 45 | [Replace C macros by C++ constexpr](https://github.com/nest/nest-simulator/issues/3399) | nest/nest-simulator | C++ | S: Normal, I: No breaking change, good first issue | 691d | 2 |
-| 44 | [SCT v6.5 cannot be installed on macOS 10.15, but the version listed in documentation is ">](https://github.com/spinalcordtoolbox/spinalcordtoolbox/issues/4748) | neuropoly/spinalcordtoolbox | Python | good first issue, user requested, documentation/*.rst | 753d | 1 |
-| 44 | [SCT v6.5 cannot be installed on macOS 10.15, but the version listed in documentation is ">](https://github.com/spinalcordtoolbox/spinalcordtoolbox/issues/4748) | spinalcordtoolbox/spinalcordtoolbox | Python | good first issue, user requested, documentation/*.rst | 753d | 1 |
-| 43 | [[Serve][LLM] SGLangServer multi-replica support](https://github.com/ray-project/ray/issues/62480) | ray-project/ray | Python | bug, good-first-issue, triage | 264d | 7 |
-| 43 | [[Data] Unity Catalog Delta Table Reads Won't Work with GCP Databricks](https://github.com/ray-project/ray/issues/64880) | ray-project/ray | Python | good-first-issue, data, help-wanted | 162d | 6 |
-| 40 | [Plain-text TSV for motion/physio doesn't scale, can we allow a compact binary format?](https://github.com/bids-standard/bids-specification/issues/2463) | bids-standard/bids-specification | Python | good first issue, data format | 174d | 10 |
+| 154 | [Remove `ignored` classifications from code.](https://github.com/ME-ICA/tedana/issues/1503) ⭐ yours | ME-ICA/tedana | Python | good first issue, refactoring, effort: low | 105d | 1 |
+| 59 | [Add support for saving larger-resolution images](https://github.com/mne-tools/mne-python/issues/14385) | mne-tools/mne-python | Python | ENH, EASY | 84d | 2 |
+| 55 | [Revise node argument to update_value_param()](https://github.com/nest/nest-simulator/issues/3734) | nest/nest-simulator | C++ | S: Normal, T: Maintenance, I: No breaking change | 325d | 1 |
+| 54 | [[Feature] progress bar during saving of curated data in the `napari` GUI](https://github.com/brainglobe/cellfinder/issues/626) | brainglobe/cellfinder | Python | enhancement, good first issue | 202d | 2 |
+| 54 | [1D intercept of length 1 is accepted as `fix_params` in population GLM with more than 1 un](https://github.com/flatironinstitute/nemos/issues/642) | flatironinstitute/nemos | Python | bug, good first issue | 78d | 6 |
+| 54 | [Include problematic code in ErrorHandler reports](https://github.com/genn-team/genn/issues/752) | genn-team/genn | C++ | enhancement, good first issue | 226d | 2 |
+| 53 | [Windows: .hook_warn_last mtime never advances, so the daily hook reminder prints on every ](https://github.com/rtk-ai/rtk/issues/4746) | rtk-ai/rtk | Rust | bug, good first issue, area:cli | 68d | 2 |
+| 50 | [Test CI test on Apple MPS](https://github.com/deepinv/deepinv/issues/1265) | deepinv/deepinv | Python | good first issue, priority: low, core | 173d | 3 |
+| 45 | [Idea: Use MathJax for expressions](https://github.com/bids-standard/bids-specification/issues/2186) | bids-standard/bids-specification | Python | good first issue | 491d | 2 |
+| 45 | [Replace C macros by C++ constexpr](https://github.com/nest/nest-simulator/issues/3399) | nest/nest-simulator | C++ | S: Normal, I: No breaking change, good first issue | 692d | 2 |
+| 44 | [SCT v6.5 cannot be installed on macOS 10.15, but the version listed in documentation is ">](https://github.com/spinalcordtoolbox/spinalcordtoolbox/issues/4748) | neuropoly/spinalcordtoolbox | Python | good first issue, user requested, documentation/*.rst | 754d | 1 |
+| 44 | [SCT v6.5 cannot be installed on macOS 10.15, but the version listed in documentation is ">](https://github.com/spinalcordtoolbox/spinalcordtoolbox/issues/4748) | spinalcordtoolbox/spinalcordtoolbox | Python | good first issue, user requested, documentation/*.rst | 754d | 1 |
+| 43 | [[Serve][LLM] SGLangServer multi-replica support](https://github.com/ray-project/ray/issues/62480) | ray-project/ray | Python | bug, good-first-issue, triage | 265d | 7 |
+| 43 | [[Data] Unity Catalog Delta Table Reads Won't Work with GCP Databricks](https://github.com/ray-project/ray/issues/64880) | ray-project/ray | Python | good-first-issue, data, help-wanted | 163d | 6 |
+| 40 | [Plain-text TSV for motion/physio doesn't scale, can we allow a compact binary format?](https://github.com/bids-standard/bids-specification/issues/2463) | bids-standard/bids-specification | Python | good first issue, data format | 175d | 10 |
 <!-- TOP-END -->
 
-## Neuro / neuro-AI (16)
+## Neuro / neuro-AI (15)
 | Score | Issue | Repo | Lang | Labels | Age | 💬 |
 |---|---|---|---|---|---|---|
-| 154 | [Remove `ignored` classifications from code.](https://github.com/ME-ICA/tedana/issues/1503) ⭐ yours | ME-ICA/tedana | Python | good first issue, refactoring, effort: low | 104d | 1 |
-| 59 | [Add support for saving larger-resolution images](https://github.com/mne-tools/mne-python/issues/14385) | mne-tools/mne-python | Python | ENH, EASY | 83d | 2 |
-| 55 | [Revise node argument to update_value_param()](https://github.com/nest/nest-simulator/issues/3734) | nest/nest-simulator | C++ | S: Normal, T: Maintenance, I: No breaking change | 324d | 1 |
-| 54 | [[Feature] progress bar during saving of curated data in the `napari` GUI](https://github.com/brainglobe/cellfinder/issues/626) | brainglobe/cellfinder | Python | enhancement, good first issue | 201d | 2 |
-| 54 | [1D intercept of length 1 is accepted as `fix_params` in population GLM with more than 1 un](https://github.com/flatironinstitute/nemos/issues/642) | flatironinstitute/nemos | Python | bug, good first issue | 77d | 6 |
-| 54 | [Include problematic code in ErrorHandler reports](https://github.com/genn-team/genn/issues/752) | genn-team/genn | C++ | enhancement, good first issue | 225d | 2 |
-| 50 | [Test CI test on Apple MPS](https://github.com/deepinv/deepinv/issues/1265) | deepinv/deepinv | Python | good first issue, priority: low, core | 172d | 3 |
-| 45 | [Idea: Use MathJax for expressions](https://github.com/bids-standard/bids-specification/issues/2186) | bids-standard/bids-specification | Python | good first issue | 490d | 2 |
-| 45 | [Replace C macros by C++ constexpr](https://github.com/nest/nest-simulator/issues/3399) | nest/nest-simulator | C++ | S: Normal, I: No breaking change, good first issue | 691d | 2 |
-| 44 | [SCT v6.5 cannot be installed on macOS 10.15, but the version listed in documentation is ">](https://github.com/spinalcordtoolbox/spinalcordtoolbox/issues/4748) | neuropoly/spinalcordtoolbox | Python | good first issue, user requested, documentation/*.rst | 753d | 1 |
-| 44 | [SCT v6.5 cannot be installed on macOS 10.15, but the version listed in documentation is ">](https://github.com/spinalcordtoolbox/spinalcordtoolbox/issues/4748) | spinalcordtoolbox/spinalcordtoolbox | Python | good first issue, user requested, documentation/*.rst | 753d | 1 |
-| 40 | [Plain-text TSV for motion/physio doesn't scale, can we allow a compact binary format?](https://github.com/bids-standard/bids-specification/issues/2463) | bids-standard/bids-specification | Python | good first issue, data format | 174d | 10 |
-| 40 | [Static typing everywhere](https://github.com/deepinv/deepinv/issues/536) | deepinv/deepinv | Python | good first issue, open to contribs, core | 564d | 3 |
-| 39 | [Output TSNR maps and summary statistics](https://github.com/ME-ICA/tedana/issues/1556) ⚠️ claimed? | ME-ICA/tedana | Python | enhancement, good first issue, priority: medium | 28d | 3 |
-| 39 | [Fix the indentation in OASIS3-to-BIDS - supported modalities](https://github.com/aramis-lab/clinica/issues/1391) | aramis-lab/clinica | Python | good first issue, doc | 767d | 6 |
-| 25 | [Replace Crout LU decomposition with Eigen](https://github.com/neuronsimulator/nrn/issues/3881) ⚠️ claimed? | neuronsimulator/nrn | C++ | enhancement, good for beginners, nmodl | 85d | 0 |
+| 154 | [Remove `ignored` classifications from code.](https://github.com/ME-ICA/tedana/issues/1503) ⭐ yours | ME-ICA/tedana | Python | good first issue, refactoring, effort: low | 105d | 1 |
+| 59 | [Add support for saving larger-resolution images](https://github.com/mne-tools/mne-python/issues/14385) | mne-tools/mne-python | Python | ENH, EASY | 84d | 2 |
+| 55 | [Revise node argument to update_value_param()](https://github.com/nest/nest-simulator/issues/3734) | nest/nest-simulator | C++ | S: Normal, T: Maintenance, I: No breaking change | 325d | 1 |
+| 54 | [[Feature] progress bar during saving of curated data in the `napari` GUI](https://github.com/brainglobe/cellfinder/issues/626) | brainglobe/cellfinder | Python | enhancement, good first issue | 202d | 2 |
+| 54 | [1D intercept of length 1 is accepted as `fix_params` in population GLM with more than 1 un](https://github.com/flatironinstitute/nemos/issues/642) | flatironinstitute/nemos | Python | bug, good first issue | 78d | 6 |
+| 54 | [Include problematic code in ErrorHandler reports](https://github.com/genn-team/genn/issues/752) | genn-team/genn | C++ | enhancement, good first issue | 226d | 2 |
+| 50 | [Test CI test on Apple MPS](https://github.com/deepinv/deepinv/issues/1265) | deepinv/deepinv | Python | good first issue, priority: low, core | 173d | 3 |
+| 45 | [Idea: Use MathJax for expressions](https://github.com/bids-standard/bids-specification/issues/2186) | bids-standard/bids-specification | Python | good first issue | 491d | 2 |
+| 45 | [Replace C macros by C++ constexpr](https://github.com/nest/nest-simulator/issues/3399) | nest/nest-simulator | C++ | S: Normal, I: No breaking change, good first issue | 692d | 2 |
+| 44 | [SCT v6.5 cannot be installed on macOS 10.15, but the version listed in documentation is ">](https://github.com/spinalcordtoolbox/spinalcordtoolbox/issues/4748) | neuropoly/spinalcordtoolbox | Python | good first issue, user requested, documentation/*.rst | 754d | 1 |
+| 44 | [SCT v6.5 cannot be installed on macOS 10.15, but the version listed in documentation is ">](https://github.com/spinalcordtoolbox/spinalcordtoolbox/issues/4748) | spinalcordtoolbox/spinalcordtoolbox | Python | good first issue, user requested, documentation/*.rst | 754d | 1 |
+| 40 | [Plain-text TSV for motion/physio doesn't scale, can we allow a compact binary format?](https://github.com/bids-standard/bids-specification/issues/2463) | bids-standard/bids-specification | Python | good first issue, data format | 175d | 10 |
+| 40 | [Static typing everywhere](https://github.com/deepinv/deepinv/issues/536) | deepinv/deepinv | Python | good first issue, open to contribs, core | 565d | 3 |
+| 39 | [Output TSNR maps and summary statistics](https://github.com/ME-ICA/tedana/issues/1556) ⚠️ claimed? | ME-ICA/tedana | Python | enhancement, good first issue, priority: medium | 29d | 3 |
+| 39 | [Fix the indentation in OASIS3-to-BIDS - supported modalities](https://github.com/aramis-lab/clinica/issues/1391) | aramis-lab/clinica | Python | good first issue, doc | 768d | 6 |
 
 ## AI / ML / LLM (14)
 | Score | Issue | Repo | Lang | Labels | Age | 💬 |
 |---|---|---|---|---|---|---|
-| 53 | [Windows: .hook_warn_last mtime never advances, so the daily hook reminder prints on every ](https://github.com/rtk-ai/rtk/issues/4746) | rtk-ai/rtk | Rust | bug, good first issue, area:cli | 67d | 2 |
-| 43 | [[Serve][LLM] SGLangServer multi-replica support](https://github.com/ray-project/ray/issues/62480) | ray-project/ray | Python | bug, good-first-issue, triage | 264d | 7 |
-| 43 | [[Data] Unity Catalog Delta Table Reads Won't Work with GCP Databricks](https://github.com/ray-project/ray/issues/64880) | ray-project/ray | Python | good-first-issue, data, help-wanted | 162d | 6 |
-| 33 | [[Feature request] Check whether we should introduce https://scientific-python.org/specs/sp](https://github.com/onnx/onnx/issues/7212) | onnx/onnx | Python | topic: build, good first issue, module: CI pipelines | 508d | 4 |
-| 33 | [Enable clang-tidy check modernize-use-starts-ends-with](https://github.com/onnx/onnx/issues/9091) ⚠️ claimed? | onnx/onnx | Python | good first issue, contributions welcome, topic: better engineering | 11d | 3 |
-| 33 | [[Tune] Tuner.fit output table not visible in Dark mode](https://github.com/ray-project/ray/issues/52656) | ray-project/ray | Python | bug, good-first-issue, tune | 610d | 3 |
-| 33 | [[core] Adopt `absl::InlinedVector` for small, frequently-allocated collections](https://github.com/ray-project/ray/issues/59884) | ray-project/ray | Python | good-first-issue, core, contribution-welcome | 357d | 9 |
-| 33 | [Docs idea: Screwtape agent_fleet_compliance for agent spend audit](https://github.com/run-llama/llama_index/issues/24363) ⚠️ claimed? | run-llama/llama_index | Python | good first issue | 39d | 1 |
-| 28 | [rewrite property to accept session: Session as parameter](https://github.com/langgenius/dify/issues/45166) ⚠️ claimed? | langgenius/dify | Python | good first issue | 60d | 8 |
-| 28 | [Visual summary of the agent harness architecture](https://github.com/shareAI-lab/learn-claude-code/issues/355) ⚠️ claimed? | shareAI-lab/learn-claude-code | Python | good first issue | 204d | 1 |
-| 23 | [Compile bug: ios swift xcode build error when upgrade to llama : use cmake for swift build](https://github.com/ggml-org/llama.cpp/issues/10747) | ggml-org/llama.cpp | C++ | help wanted, good first issue, build | 750d | 41 |
-| 23 | [Comparison of Different Fine-Tuning Techniques for Conversational AI](https://github.com/huggingface/peft/issues/2310) | huggingface/peft | Python | good first issue, help wanted, contributions-welcome | 721d | 180 |
-| 23 | [[Feature request] `torch.export` .save/.load could support `safetensors` and/or `weights_o](https://github.com/pytorch/pytorch/issues/153410) | pytorch/pytorch | Python | good first issue, oncall: pt2, export-triaged | 596d | 19 |
-| 3 | [foreach_map enhancements](https://github.com/pytorch/pytorch/issues/158968) ⚠️ claimed? | pytorch/pytorch | Python | feature, good first issue, triaged | 524d | 19 |
+| 53 | [Windows: .hook_warn_last mtime never advances, so the daily hook reminder prints on every ](https://github.com/rtk-ai/rtk/issues/4746) | rtk-ai/rtk | Rust | bug, good first issue, area:cli | 68d | 2 |
+| 43 | [[Serve][LLM] SGLangServer multi-replica support](https://github.com/ray-project/ray/issues/62480) | ray-project/ray | Python | bug, good-first-issue, triage | 265d | 7 |
+| 43 | [[Data] Unity Catalog Delta Table Reads Won't Work with GCP Databricks](https://github.com/ray-project/ray/issues/64880) | ray-project/ray | Python | good-first-issue, data, help-wanted | 163d | 6 |
+| 33 | [[Feature request] Check whether we should introduce https://scientific-python.org/specs/sp](https://github.com/onnx/onnx/issues/7212) | onnx/onnx | Python | topic: build, good first issue, module: CI pipelines | 509d | 4 |
+| 33 | [Enable clang-tidy check modernize-use-starts-ends-with](https://github.com/onnx/onnx/issues/9091) ⚠️ claimed? | onnx/onnx | Python | good first issue, contributions welcome, topic: better engineering | 12d | 3 |
+| 33 | [[Tune] Tuner.fit output table not visible in Dark mode](https://github.com/ray-project/ray/issues/52656) | ray-project/ray | Python | bug, good-first-issue, tune | 611d | 3 |
+| 33 | [[core] Adopt `absl::InlinedVector` for small, frequently-allocated collections](https://github.com/ray-project/ray/issues/59884) | ray-project/ray | Python | good-first-issue, core, contribution-welcome | 358d | 9 |
+| 33 | [Docs idea: Screwtape agent_fleet_compliance for agent spend audit](https://github.com/run-llama/llama_index/issues/24363) ⚠️ claimed? | run-llama/llama_index | Python | good first issue | 40d | 1 |
+| 28 | [rewrite property to accept session: Session as parameter](https://github.com/langgenius/dify/issues/45166) ⚠️ claimed? | langgenius/dify | Python | good first issue | 61d | 8 |
+| 28 | [Visual summary of the agent harness architecture](https://github.com/shareAI-lab/learn-claude-code/issues/355) ⚠️ claimed? | shareAI-lab/learn-claude-code | Python | good first issue | 205d | 1 |
+| 23 | [Compile bug: ios swift xcode build error when upgrade to llama : use cmake for swift build](https://github.com/ggml-org/llama.cpp/issues/10747) | ggml-org/llama.cpp | C++ | help wanted, good first issue, build | 751d | 41 |
+| 23 | [Comparison of Different Fine-Tuning Techniques for Conversational AI](https://github.com/huggingface/peft/issues/2310) | huggingface/peft | Python | good first issue, help wanted, contributions-welcome | 722d | 180 |
+| 23 | [[Feature request] `torch.export` .save/.load could support `safetensors` and/or `weights_o](https://github.com/pytorch/pytorch/issues/153410) | pytorch/pytorch | Python | good first issue, oncall: pt2, export-triaged | 597d | 19 |
+| 3 | [foreach_map enhancements](https://github.com/pytorch/pytorch/issues/158968) ⚠️ claimed? | pytorch/pytorch | Python | feature, good first issue, triaged | 525d | 19 |
 
 ## Recently closed
 | Issue | Repo | Why | On |
 |---|---|---|---|
+| [Replace Crout LU decomposition with Eigen](https://github.com/neuronsimulator/nrn/issues/3881) | neuronsimulator/nrn | issue closed | 2026-12-31 |
 | [ToDo: Squid should change size based on age](https://github.com/ViciousSquid/Dosidicus/issues/31) | ViciousSquid/Dosidicus | open PR by joshua-anojulu | 2026-12-30 |
 | [[Core] ray._raylet.ObjectRef and ray.types.ObjectRef type compabtibili](https://github.com/ray-project/ray/issues/53591) | ray-project/ray | open PR by ishitadas03 | 2026-12-23 |
 | [Document using Unity Ontology tools from Airflow agents with Databrick](https://github.com/apache/airflow/issues/79263) | apache/airflow | open PR by orlandoascanio | 2026-12-22 |
@@ -77,4 +77,3 @@ _Updated 2026-12-30 07:02 UTC · 30 active · +0 new today · 1 closed today_
 | [Physics User Guide more verbose](https://github.com/deepinv/deepinv/issues/643) | deepinv/deepinv | open PR by hasnaaain | 2026-11-28 |
 | [Display filename for image being shown in QC report (i.e. output image](https://github.com/spinalcordtoolbox/spinalcordtoolbox/issues/5141) | neuropoly/spinalcordtoolbox | assigned to elhil | 2026-11-28 |
 | [Display filename for image being shown in QC report (i.e. output image](https://github.com/spinalcordtoolbox/spinalcordtoolbox/issues/5141) | spinalcordtoolbox/spinalcordtoolbox | assigned to elhil | 2026-11-28 |
-| [Error in bregman_prox description](https://github.com/deepinv/deepinv/issues/1112) | deepinv/deepinv | issue closed | 2026-11-24 |
